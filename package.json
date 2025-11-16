@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "build-app-prod": "tsx ./configs/esbuild.app.prod.config.ts",
+    "build-lib-prod": "tsx ./configs/esbuild.lib.prod.config.ts",
+    "build-app-dev": "tsx ./configs/esbuild.app.dev.config.ts"
+  },
+  "dependencies": {
+    "esbuild": "^0.27.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6"
+  }
+}
